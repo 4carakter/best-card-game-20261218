@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentera Duel — a lantern card game</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="stage" aria-label="Lentera Duel card game">
+  <div id="lanterns" aria-hidden="true"></div>
+  <header id="hud"></header>
+  <section id="foe-zone" aria-label="Opponent"></section>
+  <section id="table" aria-label="Table"></section>
+  <section id="you-zone" aria-label="Your hand"></section>
+  <div id="overlay"></div>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
